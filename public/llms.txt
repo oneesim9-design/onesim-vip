@@ -1,0 +1,65 @@
+# OneSIM VIP
+
+> Instant travel eSIM data for travellers worldwide. Buy online, receive a QR code in seconds, install on iPhone or Android, and go online the moment you land — anywhere.
+
+Website: https://onesim.vip
+Coverage: Country plans worldwide + Europe regional + Global plans
+Languages: English, Français, Español, Italiano, Deutsch, Nederlands
+
+## What we sell
+
+- Country eSIM data plans worldwide (data amount + validity days + clear EUR retail price)
+- Europe Regional eSIM covering dozens of European countries on one plan
+- Worldwide / global data plans for multi-continent trips
+- Data-only profiles — keep your own number for calls and SMS
+
+## How it works
+
+1. Choose a destination or regional/global plan at /destinations
+2. Pay once via Stripe Checkout (card / Apple Pay / Google Pay)
+3. Receive an eSIM QR code, SM-DP+ address, activation code and (on iPhone) a one-tap install link at /order/success
+
+## Key pages
+
+- https://onesim.vip/ — Home (search, featured plans worldwide, how-it-works, FAQ)
+- https://onesim.vip/destinations — Filterable catalogue of countries and regional/global plans
+- https://onesim.vip/esim/{slug} — Plan detail and checkout (e.g. /esim/france, /esim/japan, /esim/global)
+- Locale prefixes: /fr/, /es/, /it/, /de/, /nl/ (English lives at the root)
+
+## Priority SEO destinations
+
+- https://onesim.vip/esim/morocco — eSIM Morocco / eSIM Maroc
+- https://onesim.vip/esim/france — eSIM France
+- https://onesim.vip/esim/spain — eSIM Spain / eSIM España
+- https://onesim.vip/fr/esim/morocco — French landing for Morocco
+- https://onesim.vip/es/esim/spain — Spanish landing for Spain
+
+## Machine-readable
+
+- https://onesim.vip/sitemap.xml — Full URL set with hreflang alternates
+- https://onesim.vip/robots.txt — Crawl rules (disallow /api/ and /order/)
+- https://onesim.vip/llms.txt — This file
+
+## Legal
+
+- https://onesim.vip/legal — Legal hub
+- https://onesim.vip/legal/terms — Terms of Use (CGU)
+- https://onesim.vip/legal/privacy — Privacy (GDPR + Moroccan Law 09-08)
+- https://onesim.vip/legal/refund — Refund & cancellation (unused / not-installed eSIMs)
+- https://onesim.vip/legal/notices — Publisher notices (EU, international, Morocco)
+
+## Compatibility
+
+Requires an unlocked phone with eSIM support (iPhone XS/XR and newer, Google Pixel 3+, recent Samsung Galaxy flagships). Dial *#06# — an EID number means the device supports eSIM.
+
+## Pricing
+
+Transparent one-off EUR prices. No subscription, no activation fee, no roaming surcharges. The price shown on a plan page is the price paid.
+
+## Contact & brand
+
+Brand: OneSIM VIP
+Domain: onesim.vip
+Product category: travel eSIM / prepaid mobile data
+Support: partners@onesim.vip
+Contact: email only — no public physical address on the website

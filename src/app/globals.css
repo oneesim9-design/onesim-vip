@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f2f3f5;
+  --color-elevated: #ffffff;
+  --color-ink: #12141a;
+  --color-mute: #5a6170;
+  --color-line: #d5d8e0;
+  --color-crimson: #d10f3f;
+  --color-crimson-hi: #e11d48;
+  --color-sea: #0b6e7a;
+  --color-sea-hi: #0f8a98;
+
+  /* shadcn-compatible aliases (map to OneSIM tokens) */
+  --color-background: var(--color-canvas);
+  --color-foreground: var(--color-ink);
+  --color-card: var(--color-elevated);
+  --color-card-foreground: var(--color-ink);
+  --color-muted: #e8eaef;
+  --color-muted-foreground: var(--color-mute);
+  --color-primary: var(--color-crimson);
+  --color-primary-foreground: #ffffff;
+  --color-border: var(--color-line);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    background: var(--color-canvas);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: rgb(209 15 63 / 0.18);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-sea);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility wrap {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 72rem;
+  padding-inline: 1.25rem;
+  @media (min-width: 40rem) {
+    padding-inline: 2rem;
+  }
+}
+
+/* Flat paper panel — no blur, no glow */
+@utility paper {
+  background: var(--color-elevated);
+  border: 1px solid var(--color-line);
+}
+
+@utility surface {
+  background: var(--color-elevated);
+  border: 1px solid var(--color-line);
+}
+
+/* Soft graph paper behind the hero */
+@utility bg-lattice {
+  background-image:
+    linear-gradient(rgb(18 20 26 / 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(18 20 26 / 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(#000 40%, transparent 100%);
+  -webkit-mask-image: linear-gradient(#000 40%, transparent 100%);
+}
+
+@utility notch-x {
+  mask-image: radial-gradient(circle 11px at 0 var(--notch, 70%), transparent 98%, #000),
+    radial-gradient(circle 11px at 100% var(--notch, 70%), transparent 98%, #000);
+  mask-composite: intersect;
+  -webkit-mask-composite: source-in;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@utility animate-rise {
+  animation: rise 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes ticket-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@utility animate-ticket-in {
+  animation: ticket-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes assistant-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes assistant-pulse {
+  0%,
+  100% {
+    box-shadow: 0 10px 28px rgb(37 99 235 / 0.28);
+  }
+  50% {
+    box-shadow: 0 14px 36px rgb(219 39 119 / 0.35);
+  }
+}
+
+@keyframes assistant-wiggle {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@utility animate-assistant-float {
+  animation:
+    assistant-float 2.8s ease-in-out infinite,
+    assistant-pulse 2.8s ease-in-out infinite;
+}
+
+@utility animate-assistant-wiggle {
+  animation: assistant-wiggle 2.8s ease-in-out infinite;
+}

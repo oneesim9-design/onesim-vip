@@ -1,0 +1,19 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+secrets-local*
+*secret*
+*clé*
+*cle secrete*
+*stripe*.txt*
+npm-debug.log*
+.DS_Store
+*.jfif
+logo news.webp
+Logo esim.webp
+logo-dashboard.*
