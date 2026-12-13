@@ -8,7 +8,7 @@ export const nl: Dictionary = {
     destinationsTitle: "eSIM-databundels wereldwijd",
     destinationsDescription:
       "Vergelijk eSIM-bundels per land en regio wereldwijd: data, geldigheid, netwerk en een duidelijke eindprijs in euro.",
-    planTitle: "{name} eSIM — bundels vanaf {price}",
+    planTitle: "eSIM {name} — bundels vanaf {price}",
     planDescription:
       "Directe eSIM voor {name} vanaf {price}. Kies data en geldigheid, betaal één keer en installeer binnen minuten met een QR-code.",
     successTitle: "Jouw eSIM",
@@ -235,7 +235,7 @@ export const nl: Dictionary = {
   },
   plan: {
     back: "Alle bestemmingen",
-    heading: "{name} eSIM",
+    heading: "eSIM {name}",
     sub: "Direct mobiele data voor {name}. Kies een bundel, betaal één keer en scan je QR-code.",
     seoBody:
       "OneSIM VIP verkoopt prepaid data-eSIM's voor {name}. Prijzen zijn definitief in euro's, levering via QR-code direct na betaling, en je houdt je gebruikelijke nummer voor bellen en sms. Kies data en geldigheid passend bij je reis en installeer vóór vertrek of bij aankomst.",

@@ -9,22 +9,17 @@ import { PlanPicker } from "@/components/plan/PlanPicker";
 import { countryName, formatEur, isLocale, localePath, type Locale } from "@/i18n/config";
 import { format, getDictionary } from "@/i18n/dictionaries";
 import { getCatalogSource, getDestination, getDestinations } from "@/lib/catalog";
-import { DESTINATION_BY_SLUG } from "@/lib/catalog/destinations";
 import { getDestinationSeo } from "@/lib/catalog/destination-seo";
 import { destinationName, formatData } from "@/lib/catalog/display";
 import { breadcrumbJsonLd, organizationJsonLd } from "@/lib/seo";
 import { absoluteUrl, pageAlternates, SITE_NAME } from "@/lib/site";
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 export const dynamicParams = true;
 
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
 };
-
-export function generateStaticParams() {
-  return [...DESTINATION_BY_SLUG.keys()].map((slug) => ({ slug }));
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
@@ -35,12 +30,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const name = destinationName(destination.code, locale, dict);
   const price = formatEur(destination.minPriceCents, locale);
   const seo = getDestinationSeo(slug, locale);
+  // Keyword-first titles for SERP: "eSIM Maroc…", "eSIM France…", etc.
   const title = seo ? format(seo.metaTitle, { price }) : format(dict.meta.planTitle, { name, price });
   const description = seo
     ? format(seo.metaDescription, { price })
     : format(dict.meta.planDescription, { name, price });
   return {
-    title,
+    title: { absolute: `${title} · ${SITE_NAME}` },
     description,
     alternates: pageAlternates(locale, `/esim/${slug}`),
     openGraph: { title, description, url: absoluteUrl(localePath(locale, `/esim/${slug}`)) },

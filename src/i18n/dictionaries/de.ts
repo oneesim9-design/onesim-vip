@@ -8,7 +8,7 @@ export const de: Dictionary = {
     destinationsTitle: "eSIM-Datentarife weltweit",
     destinationsDescription:
       "Vergleichen Sie eSIM-Tarife nach Land und Region weltweit: Datenvolumen, Laufzeit, Netz und ein klarer Endpreis in Euro.",
-    planTitle: "{name} eSIM — Tarife ab {price}",
+    planTitle: "eSIM {name} — Tarife ab {price}",
     planDescription:
       "Sofort-eSIM für {name} ab {price}. Daten und Laufzeit wählen, einmal zahlen und in wenigen Minuten per QR-Code installieren.",
     successTitle: "Ihre eSIM",
@@ -235,7 +235,7 @@ export const de: Dictionary = {
   },
   plan: {
     back: "Alle Reiseziele",
-    heading: "{name} eSIM",
+    heading: "eSIM {name}",
     sub: "Sofort mobile Daten für {name}. Tarif wählen, einmal zahlen und QR-Code scannen.",
     seoBody:
       "OneSIM VIP verkauft Prepaid-Daten-eSIMs für {name}. Preise sind final in Euro, Lieferung per QR-Code direkt nach der Zahlung, und Sie behalten Ihre übliche Nummer für Anrufe und SMS. Wählen Sie Daten und Laufzeit passend zur Reise und installieren Sie vor dem Flug oder bei der Ankunft.",

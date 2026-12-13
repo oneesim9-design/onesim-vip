@@ -18,7 +18,8 @@ import { buildSearchItems } from "@/lib/catalog/search-items";
 import { organizationJsonLd, searchActionJsonLd } from "@/lib/seo";
 import { absoluteUrl, pageAlternates, SITE_NAME } from "@/lib/site";
 
-export const revalidate = 3600;
+/** Live catalogue must not be frozen at build time (eSIM Access is often unreachable from build IPs). */
+export const dynamic = "force-dynamic";
 
 type Props = { params: Promise<{ locale: string }> };
 

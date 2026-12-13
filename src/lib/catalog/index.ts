@@ -13,10 +13,7 @@ interface Catalog {
 
 let cache: { at: number; value: Promise<Catalog> } | null = null;
 
-async function build(): Promise<Catalog> {
-  const provider = getProvider();
-  const plans = await provider.listPlans();
-
+async function catalogFromPlans(plans: Plan[], source: Catalog["source"]): Promise<Catalog> {
   const bySlug = new Map<string, Plan[]>();
   for (const plan of plans) {
     const list = bySlug.get(plan.destinationSlug) ?? [];
@@ -39,7 +36,20 @@ async function build(): Promise<Catalog> {
     });
   }
 
-  return { destinations, plans: new Map(plans.map((p) => [p.id, p])), source: provider.name };
+  return { destinations, plans: new Map(plans.map((p) => [p.id, p])), source };
+}
+
+async function build(): Promise<Catalog> {
+  const provider = getProvider();
+  try {
+    return await catalogFromPlans(await provider.listPlans(), provider.name);
+  } catch (error) {
+    // Live provider can be unreachable from Vercel build machines; never fail the whole site.
+    if (provider.name === "mock") throw error;
+    console.error("[catalog] eSIM Access unavailable, falling back to mock catalogue", error);
+    const { mockProvider } = await import("@/lib/esim/mock");
+    return catalogFromPlans(await mockProvider.listPlans(), "mock");
+  }
 }
 
 /** 10-minute in-memory cache with in-flight de-duplication. Failed builds are not cached. */

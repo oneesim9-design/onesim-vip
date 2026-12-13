@@ -6,9 +6,9 @@ export const en = {
     destinationsTitle: "eSIM data plans worldwide",
     destinationsDescription:
       "Compare eSIM data plans by country and region across the world: data, validity, network and a clear final price in euros.",
-    planTitle: "{name} eSIM — data plans from {price}",
+    planTitle: "eSIM {name} — data plans from {price}",
     planDescription:
-      "Instant {name} eSIM from {price}. Pick your data and validity, pay once and install by QR code in minutes.",
+      "eSIM {name} from {price}. Pick your data and validity, pay once and install by QR code in minutes.",
     successTitle: "Your eSIM",
   },
   common: {
@@ -234,7 +234,7 @@ export const en = {
   },
   plan: {
     back: "All destinations",
-    heading: "{name} eSIM",
+    heading: "eSIM {name}",
     sub: "Instant mobile data for {name}. Choose a plan, pay once and scan your QR code.",
     seoBody:
       "OneSIM VIP sells prepaid data eSIMs for {name}. Prices are final in euros, delivery is by QR code right after payment, and you keep your usual number for calls and SMS. Pick the data and validity that match your trip, then install before you travel or when you land.",

@@ -17,3 +17,8 @@ npm-debug.log*
 logo news.webp
 Logo esim.webp
 logo-dashboard.*
+
+.vercel
+.env
+.env.*
+!.env.example

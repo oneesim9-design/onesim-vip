@@ -2,7 +2,7 @@
 
 > Instant travel eSIM data for travellers worldwide. Buy online, receive a QR code in seconds, install on iPhone or Android, and go online the moment you land — anywhere.
 
-Website: https://onesim.vip
+Website: [onesim.vip](https://onesim.vip)
 Coverage: Country plans worldwide + Europe regional + Global plans
 Languages: English, Français, Español, Italiano, Deutsch, Nederlands
 
@@ -15,38 +15,38 @@ Languages: English, Français, Español, Italiano, Deutsch, Nederlands
 
 ## How it works
 
-1. Choose a destination or regional/global plan at /destinations
+1. Choose a destination or regional/global plan at [Destinations](https://onesim.vip/destinations)
 2. Pay once via Stripe Checkout (card / Apple Pay / Google Pay)
-3. Receive an eSIM QR code, SM-DP+ address, activation code and (on iPhone) a one-tap install link at /order/success
+3. Receive an eSIM QR code, SM-DP+ address, activation code and (on iPhone) a one-tap install link at [Order success](https://onesim.vip/order/success)
 
 ## Key pages
 
-- https://onesim.vip/ — Home (search, featured plans worldwide, how-it-works, FAQ)
-- https://onesim.vip/destinations — Filterable catalogue of countries and regional/global plans
-- https://onesim.vip/esim/{slug} — Plan detail and checkout (e.g. /esim/france, /esim/japan, /esim/global)
+- [Home](https://onesim.vip/) — Search, featured plans worldwide, how-it-works, FAQ
+- [Destinations](https://onesim.vip/destinations) — Filterable catalogue of countries and regional/global plans
+- [Plan detail](https://onesim.vip/esim/france) — Plan detail and checkout (e.g. /esim/france, /esim/japan, /esim/global)
 - Locale prefixes: /fr/, /es/, /it/, /de/, /nl/ (English lives at the root)
 
 ## Priority SEO destinations
 
-- https://onesim.vip/esim/morocco — eSIM Morocco / eSIM Maroc
-- https://onesim.vip/esim/france — eSIM France
-- https://onesim.vip/esim/spain — eSIM Spain / eSIM España
-- https://onesim.vip/fr/esim/morocco — French landing for Morocco
-- https://onesim.vip/es/esim/spain — Spanish landing for Spain
+- [eSIM Morocco](https://onesim.vip/esim/morocco) — eSIM Morocco / eSIM Maroc
+- [eSIM France](https://onesim.vip/esim/france) — eSIM France
+- [eSIM Spain](https://onesim.vip/esim/spain) — eSIM Spain / eSIM España
+- [eSIM Maroc (FR)](https://onesim.vip/fr/esim/morocco) — French landing for Morocco
+- [eSIM España (ES)](https://onesim.vip/es/esim/spain) — Spanish landing for Spain
 
 ## Machine-readable
 
-- https://onesim.vip/sitemap.xml — Full URL set with hreflang alternates
-- https://onesim.vip/robots.txt — Crawl rules (disallow /api/ and /order/)
-- https://onesim.vip/llms.txt — This file
+- [sitemap.xml](https://onesim.vip/sitemap.xml) — Full URL set with hreflang alternates
+- [robots.txt](https://onesim.vip/robots.txt) — Crawl rules (disallow /api/ and /order/)
+- [llms.txt](https://onesim.vip/llms.txt) — This file
 
 ## Legal
 
-- https://onesim.vip/legal — Legal hub
-- https://onesim.vip/legal/terms — Terms of Use (CGU)
-- https://onesim.vip/legal/privacy — Privacy (GDPR + Moroccan Law 09-08)
-- https://onesim.vip/legal/refund — Refund & cancellation (unused / not-installed eSIMs)
-- https://onesim.vip/legal/notices — Publisher notices (EU, international, Morocco)
+- [Legal hub](https://onesim.vip/legal) — Legal hub
+- [Terms](https://onesim.vip/legal/terms) — Terms of Use (CGU)
+- [Privacy](https://onesim.vip/legal/privacy) — Privacy (GDPR + Moroccan Law 09-08)
+- [Refunds](https://onesim.vip/legal/refund) — Refund & cancellation (unused / not-installed eSIMs)
+- [Notices](https://onesim.vip/legal/notices) — Publisher notices (EU, international, Morocco)
 
 ## Compatibility
 
@@ -61,5 +61,5 @@ Transparent one-off EUR prices. No subscription, no activation fee, no roaming s
 Brand: OneSIM VIP
 Domain: onesim.vip
 Product category: travel eSIM / prepaid mobile data
-Support: partners@onesim.vip
+Support: [partners@onesim.vip](mailto:partners@onesim.vip)
 Contact: email only — no public physical address on the website

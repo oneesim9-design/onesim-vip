@@ -11,7 +11,7 @@ import { destinationName, destinationNameEn, normalizeForSearch } from "@/lib/ca
 import { breadcrumbJsonLd, organizationJsonLd } from "@/lib/seo";
 import { absoluteUrl, pageAlternates, SITE_NAME } from "@/lib/site";
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 type Props = {
   params: Promise<{ locale: string }>;

@@ -15,7 +15,7 @@ interface GeminiResponse {
 }
 
 function modelId(): string {
-  return process.env.GEMINI_MODEL?.trim() || "gemini-2.0-flash";
+  return process.env.GEMINI_MODEL?.trim() || "gemini-3.8-flash";
 }
 
 export async function askAssistant(input: {
